@@ -1,4 +1,4 @@
-package tech.mrnothing.wallet;
+package tech.mrnothing.walletpreview;
 import java.io.IOException;
 import java.math.BigDecimal;
 import java.math.BigInteger;

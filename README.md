@@ -2,7 +2,7 @@
 
 An Android balance viewer for public EVM addresses. It does not hold recovery phrases or private keys, sign payments, swap assets, or ask for a wallet connection. A failed balance lookup is displayed separately from a verified zero.
 
-This is the 0.5.0 QA source candidate, derived from the 0.3 Android preview. It is not a store release. Compilation and host tests passed; a real Android device launch has not passed yet. The historical Android binaries are not built from this snapshot. This snapshot does not include iOS.
+This is the 0.5.1 Android preview candidate, not a store release. It has the new application ID `tech.mrnothing.walletpreview` and installs as a separate app. Do not reinstall historical preview APKs. Compilation and host tests passed; physical-device acceptance is pending. This snapshot does not include iOS.
 
 ## Build locally
 

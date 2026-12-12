@@ -1,4 +1,4 @@
-package tech.mrnothing.wallet;
+package tech.mrnothing.walletpreview;
 
 import android.app.*;
 import android.os.Bundle;
